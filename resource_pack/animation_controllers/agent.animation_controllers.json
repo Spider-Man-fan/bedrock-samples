@@ -13,7 +13,7 @@
             {
               "shrug": "variable.agent.anim_state == 3"
             }
-					] /proc variable.agent.controller
+					] /proc 
 				},
         "swinging_arms": {
           "animations": [ "swing_arms" ],
