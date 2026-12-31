@@ -10,7 +10,7 @@
         },
         "default": {
         }
-      }"Blend":static:{
+      }"Blend":static
     },
     "controller.animation.creaking.walk": {
       "initial_state": "default",
