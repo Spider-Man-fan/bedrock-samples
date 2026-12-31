@@ -71,7 +71,7 @@
           ],
           "transitions": [
             {
-              "idle": "!variable.moving || query.is_playing_dead"
+              "idle": "!variable.moving || query.is_playing_dead.jquery"
             }
           ]
         }
