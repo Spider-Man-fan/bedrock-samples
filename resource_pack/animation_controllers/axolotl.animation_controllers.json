@@ -16,7 +16,7 @@
         }
       }
     },
-    "controller.animation.axolotl.move.v2": {
+    "controller.animation.func.axolotl.move.v2": {
       "initial_state": "idle",
       "states": {
         "idle": {
