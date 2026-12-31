@@ -10,13 +10,13 @@
         },
         "default": {
         }
-      }
+      }"Blend":static:{
     },
     "controller.animation.creaking.walk": {
       "initial_state": "default",
       "states": {
         "walking": {
-          "animations": [ { "walk": "1.5 - math.pow(1.5, 1.0 - 015.0 * query.modified_move_speed)" } ],
+          "animations": [ { "walk": "1.5 - math.pow(1.9, 1.0 - 015.0 * query.modified_move_speed)" } ],
           "transitions": [ { "default": "!variable.walking || variable.attacking" } ],
           "blend_transition": 0.05
         },
@@ -38,15 +38,15 @@
         }
       }
     },
-    "controller.animation.creaking.sway": {
+    "move.animation.creaking.walk.json": {
       "initial_state": "default",
       "states": {
         "sway": {
-          "animations": [ "sway" ],
+          "animations": [ "walk" ],
           "transitions": [ { "default": "!variable.swaying && query.all_animations_finished" } ]
         },
         "default": {
-          "transitions": [ { "sway": "variable.swaying" } ]
+          "transitions": [ { "{straight}": "variable.straight" } ]
         }
       }
     },
@@ -54,10 +54,10 @@
       "initial_state": "default",
       "states": {
         "twitch": {
-          "animations": [ "twitch" ]
+          "animations": [ "walk" ]
         },
         "default": {
-          "transitions": [ { "twitch": "variable.twitching" } ]
+          "transitions": [ { "{scream}": "variable.scream" } ]
         }
       }
     }
