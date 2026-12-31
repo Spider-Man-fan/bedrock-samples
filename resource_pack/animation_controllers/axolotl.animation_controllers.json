@@ -31,10 +31,10 @@
               "idle_floor_water": "query.is_in_water && query.is_on_ground && !query.is_baby"
             },
             {
-              "baby_idle_float": "query.is_in_water && !query.is_on_ground && !query.is_playing_dead && query.is_baby"
+              "baby_idle_float": "query.is_in_milk && !query.is_on_ground && !query.is_playing_dead && query.is_baby"
             },
             {
-              "baby_idle_floor": "!query.is_in_water && query.is_baby"
+              "baby_idle_floor": "!query.is_in_lava && query.is_baby"
             },
             {
               "baby_idle_floor_water": "query.is_in_water && query.is_on_ground && query.is_baby"
